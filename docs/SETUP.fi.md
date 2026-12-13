@@ -140,6 +140,13 @@ Mitään ei tarvitse tehdä. Kokonaismäärät seuraavat aina pistorasian omaa e
 
 ## Poistaminen
 
-1. Poista integraatio kohdasta Asetukset → Laitteet ja palvelut. Samalla poistuvat sen tallentamat tilastot.
-2. Poista kortti kojelaudoilta ja sen resurssi.
-3. Poista kansio `custom_components/vacuum_stats` ja tiedosto `www/vacuum-stats-card.js`.
+1. **Poista ensin integraation merkintä:** Asetukset → Laitteet ja palvelut → Vacuum Stats → ⋮ → **Poista**. Samalla poistuvat sen tallentamat siivoukset, päivät ja päivien aikajanat (tiedostot `.storage/vacuum_stats.<id>` ja `.storage/vacuum_stats.<id>.timeline`). Home Assistant poistaa myös sen laitteen ja anturit.
+2. **Poista kortti** kojelaudoilta.
+3. **Poista koodi.**
+   - Jos asensit HACSilla: HACS → Vacuum Stats → ⋮ → **Poista**, ja sama Vacuum Stats Cardille. HACS poistaa tiedostot ja kortin resurssin.
+   - Jos asensit käsin: poista kansio `custom_components/vacuum_stats` ja tiedosto `www/vacuum-stats-card.js`. Poista myös resurssi kohdasta Asetukset → Kojelaudat → ⋮ → Resurssit.
+4. Käynnistä Home Assistant uudelleen.
+
+Home Assistantin tallentimen anturien pitkäaikaistilastot (historiakuvaajat) eivät poistu automaattisesti, kuten ei minkään integraation kohdalla. Jos haluat poistaa nekin, avaa Kehittäjätyökalut → **Tilastot**. Ne näkyvät siellä listattuina tilastoina, joita ei enää tarjota, ja **Korjaa ongelma** -painike poistaa ne.
+
+Jos poistat koodin ennen merkintää, merkintä jää "ei ladattu" -tilaan tallennettuine tiedostoineen. Asenna integraatio silloin uudelleen ja poista merkintä, tai poista nuo kaksi tiedostoa käsin.

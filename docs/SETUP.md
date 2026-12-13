@@ -126,4 +126,13 @@ Nothing needs to be done. Totals always follow the plug's own energy counter, so
 
 ## Removing
 
-Delete the integration under Settings → Devices & services (this deletes its stored statistics), remove the card from your dashboards and its resource, and delete `custom_components/vacuum_stats` and `www/vacuum-stats-card.js`.
+1. **Remove the integration's entry first:** Settings → Devices & services → Vacuum Stats → ⋮ → **Delete**. This deletes its stored cleanings, days and day timelines (the files `.storage/vacuum_stats.<id>` and `.storage/vacuum_stats.<id>.timeline`), and Home Assistant removes its device and sensors.
+2. **Remove the card** from your dashboards.
+3. **Remove the code.**
+   - Installed with HACS: HACS → Vacuum Stats → ⋮ → **Remove**, and the same for Vacuum Stats Card. HACS deletes the files and the card's dashboard resource.
+   - Installed manually: delete the folder `custom_components/vacuum_stats` and the file `www/vacuum-stats-card.js`, and remove the resource under Settings → Dashboards → ⋮ → Resources.
+4. Restart Home Assistant.
+
+The long-term statistics that Home Assistant's recorder kept for the sensors (the history graphs) are not deleted automatically, like with any integration. If you want them gone too, open Developer tools → **Statistics**: they are listed as no longer provided, with a **Fix issue** button that deletes them.
+
+If you remove the code before the entry, the entry stays behind as "not loaded" with its stored files; install the integration again and delete the entry, or delete those two files by hand.

@@ -9,6 +9,7 @@ from typing import Any
 from unittest.mock import patch
 
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import device_registry as dr, entity_registry as er
 from homeassistant.helpers.storage import Store
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
@@ -108,16 +109,24 @@ async def test_next_day_is_added_and_saved(recorder_mock: Any, hass: HomeAssista
     assert saved["last_date"] == "2027-01-31"
 
 
-async def test_removed_entry_deletes_timelines(
+async def test_removed_entry_deletes_everything(
     recorder_mock: Any, hass: HomeAssistant, reference: dict[str, Any]
 ) -> None:
     entry, _, _ = await _setup(hass, reference)
     coord = entry.runtime_data
     await coord.async_flush()
     assert await coord._tl_store.async_load()
+    assert await coord._store.async_load()
+    dev_reg = dr.async_get(hass)
+    ent_reg = er.async_get(hass)
+    assert er.async_entries_for_config_entry(ent_reg, entry.entry_id)
     await hass.config_entries.async_remove(entry.entry_id)
     await hass.async_block_till_done()
+    # Both stored files, the device and every entity (sensors and the rebuild button) are gone.
     assert await coord._tl_store.async_load() is None
+    assert await coord._store.async_load() is None
+    assert not er.async_entries_for_config_entry(ent_reg, entry.entry_id)
+    assert not dr.async_entries_for_config_entry(dev_reg, entry.entry_id)
 
 
 async def test_old_timeline_format_is_rebuilt(
