@@ -139,6 +139,8 @@ async def test_websocket_data(hass: HomeAssistant, setup_entry: Any, hass_ws_cli
     # From the plug's counter; Shelly's own daily statistics show 522 Wh for this day.
     assert day29["energyWh"] == pytest.approx(522, abs=0.5)
     assert data["byType"]["vacuum_then_mop"]["sessions"] == 5
+    assert data["entities"]["vacuum"] == "vacuum.saros_20"
+    assert data["entities"]["power"] == POWER and data["entities"]["energy"] == ENERGY
 
     await client.send_json({"id": 3, "type": f"{DOMAIN}/data", "vacuum": "vacuum.other"})
     msg = await client.receive_json()

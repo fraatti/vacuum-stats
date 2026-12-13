@@ -66,9 +66,14 @@ def _loaded_coordinator(hass: HomeAssistant, connection: websocket_api.ActiveCon
 )
 @websocket_api.async_response
 async def ws_data(hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict[str, Any]) -> None:
-    """Sessions and day buckets for one vacuum, in the card's StatsResult shape, up to now."""
+    """Sessions and day buckets for one vacuum, in the card's StatsResult shape, up to now.
+
+    `entities` tells the card which entities the integration uses (including the energy and
+    power sensors chosen in its settings), so its live status line can show the dock's power.
+    """
     if coordinator := _loaded_coordinator(hass, connection, msg):
-        connection.send_result(msg["id"], await coordinator.async_export_live())
+        result = await coordinator.async_export_live()
+        connection.send_result(msg["id"], {**result, "entities": coordinator.roles()})
 
 
 def _valid_date(value: Any) -> str:
