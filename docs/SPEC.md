@@ -320,7 +320,13 @@ the integration's own storage (§9), not imported into the recorder.
 
 1. **Header**: name, period selector (7 d / 30 d / 12 months – this month and
    the 11 before it / all). Month labels carry the year in January and on the
-   first bar.
+   first bar. With integration data, ‹ range › steps back whole periods
+   (7 or 30 days, or 12 calendar months); every section then shows that
+   period, and the timeline opens its latest cleaning. Under the name, a live
+   status line: the current activity (same rules as §5, from the current
+   states; on the dock the card's own words, elsewhere Home Assistant's
+   translated status), drying time left, map while cleaning, battery, dock
+   power and any error.
 2. **Key figures**: sessions, cleaning time, area, energy, Wh per session,
    standby power. Energy tiles hidden without energy data.
 3. **Time series**: bars per day or month, switchable between energy (split

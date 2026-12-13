@@ -88,9 +88,11 @@ The energy and power fields in the card editor are only used when the integratio
 
 ## 6. What the card shows
 
-**Key figures and energy over time** – cleanings, time, area, energy, energy per cleaning and standby power for 7 days, 30 days, 12 months or everything. The bars split each day's energy by activity – standby, charging, charging and drying, mop drying, mop washing, bin emptying – so a mopping day stands out at once. Switch them to cleanings, time or area. Tap a day to open it on the timeline below.
+**Now** – under the name, a line tells what the robot is doing at this moment (cleaning, returning, charging, mop drying with the time left…) with its map, battery level, the dock's power and any error. The coloured dot uses the same colours as the timeline.
 
-<img src="images/card-overview.png" width="420" alt="Key figures and daily energy bars split by activity, with the selected day framed">
+**Key figures and energy over time** – cleanings, time, area, energy, energy per cleaning and standby power for 7 days, 30 days, 12 months or everything. The bars split each day's energy by activity – standby, charging, charging and drying, mop drying, mop washing, bin emptying – so a mopping day stands out at once. Switch them to cleanings, time or area. Tap a day to open it on the timeline below. The ‹ › buttons next to the period step back to earlier weeks, 30-day periods or years – the integration keeps every cleaning and day, so you can go back as far as it has recorded; the button between them returns to the current period.
+
+<img src="images/card-overview.png" width="420" alt="The robot's current status under its name, ‹ › period navigation, key figures and daily energy bars split by activity">
 
 **Cleanings** – every cleaning with its type, map, duration, area and energy. Tap one for its phases (vacuuming → mopping), battery, charging time, mop washes, drying time and the estimated drying share, interruptions and its energy by activity. The latest cleaning shows at once, even while the dock is still drying the mop.
 

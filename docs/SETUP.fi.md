@@ -88,9 +88,11 @@ Kortin editorin energia- ja teho-kenttiä käytetään vain silloin, kun integra
 
 ## 6. Mitä kortti näyttää
 
-**Tunnusluvut ja energia ajan mittaan.** Siivouskerrat, aika, pinta-ala, energia, energia siivousta kohden ja valmiustilan teho valitulta jaksolta: 7 päivää, 30 päivää, 12 kuukautta tai kaikki. Pylväät jakavat kunkin päivän energian toiminnoittain: valmiustila, lataus, lataus ja kuivaus, mopin kuivaus, mopin pesu ja roskien tyhjennys. Näin moppauspäivät erottuvat heti. Kuvaajan voi vaihtaa näyttämään myös siivouskerrat, ajan tai pinta-alan. Päivää napauttamalla se avautuu alempana olevalle aikajanalle.
+**Nyt.** Nimen alla oleva rivi kertoo, mitä robotti tekee juuri nyt (siivoaa, palaa telakkaan, latautuu, kuivattaa moppeja ja kuinka kauan kuivausta on jäljellä…). Rivillä näkyvät myös kartta, akun varaus, telakan teho ja mahdollinen virhe. Värillinen pallo käyttää samoja värejä kuin aikajana.
 
-<img src="images/card-overview.png" width="420" alt="Tunnusluvut ja päivittäiset energiapylväät toiminnoittain; valittu päivä kehystettynä">
+**Tunnusluvut ja energia ajan mittaan.** Siivouskerrat, aika, pinta-ala, energia, energia siivousta kohden ja valmiustilan teho valitulta jaksolta: 7 päivää, 30 päivää, 12 kuukautta tai kaikki. Pylväät jakavat kunkin päivän energian toiminnoittain: valmiustila, lataus, lataus ja kuivaus, mopin kuivaus, mopin pesu ja roskien tyhjennys. Näin moppauspäivät erottuvat heti. Kuvaajan voi vaihtaa näyttämään myös siivouskerrat, ajan tai pinta-alan. Päivää napauttamalla se avautuu alempana olevalle aikajanalle. Jaksonappien vieressä olevilla ‹ › -nuolilla pääsee aiempiin viikkoihin, 30 päivän jaksoihin tai vuosiin. Integraatio säilyttää jokaisen siivouksen ja päivän, joten taaksepäin pääsee niin pitkälle kuin sillä on tietoja. Nuolten välissä olevasta painikkeesta palaa nykyiseen jaksoon.
+
+<img src="images/card-overview.png" width="420" alt="Robotin nykytila nimen alla, ‹ › -jaksonvalinta, tunnusluvut ja päivittäiset energiapylväät toiminnoittain">
 
 **Siivoukset.** Jokainen siivous tyypin, kartan, keston, pinta-alan ja energian kanssa. Avaa siivous napauttamalla, niin näet:
 - vaiheet (imurointi → moppaus)
