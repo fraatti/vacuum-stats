@@ -1,0 +1,1134 @@
+{
+  "range": {
+    "start": 1799613615.875,
+    "end": 1801402560.206
+  },
+  "sessions": [
+    {
+      "id": "2027-01-12T18:47:27.953Z",
+      "start": 1799779647.953,
+      "runEnd": 1799781635.452,
+      "dockEnd": 1799784585.287,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Upstairs",
+      "durationMin": 33.1,
+      "robotCleaningTimeMin": 31.3,
+      "areaM2": 20.6,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1799779647.953,
+          "end": 1799781635.452,
+          "areaM2": 20.6
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 85,
+      "batteryUsedPct": 15,
+      "chargeMinutes": 44,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 0,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.2,
+        "charging": 17.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0.1,
+        "unknown": 0,
+        "total": 18.5
+      }
+    },
+    {
+      "id": "2027-01-14T15:13:50.023Z",
+      "start": 1799939630.023,
+      "runEnd": 1799947237.42,
+      "dockEnd": 1799958649.045,
+      "inProgress": false,
+      "type": "vacuum_then_mop",
+      "map": "Upstairs",
+      "durationMin": 126.8,
+      "robotCleaningTimeMin": 111.1,
+      "areaM2": 60.8,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1799939630.023,
+          "end": 1799942902.041,
+          "areaM2": 33.7
+        },
+        {
+          "type": "mop",
+          "start": 1799942902.041,
+          "end": 1799947237.42,
+          "areaM2": 27.1
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 58,
+      "batteryUsedPct": 42,
+      "chargeMinutes": 90,
+      "chargeInterrupted": false,
+      "mopWashes": 3,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": 180,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 1.8,
+        "charging_drying": 121.1,
+        "drying": 85.1,
+        "mop_washing": 21.8,
+        "bin_emptying": 2.5,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 232.8
+      }
+    },
+    {
+      "id": "2027-01-17T09:28:45.037Z",
+      "start": 1800178125.037,
+      "runEnd": 1800185753.973,
+      "dockEnd": 1800197150.044,
+      "inProgress": false,
+      "type": "vacuum_then_mop",
+      "map": "Downstairs",
+      "durationMin": 127.1,
+      "robotCleaningTimeMin": 92.7,
+      "areaM2": 52.3,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800178125.037,
+          "end": 1800183325.43,
+          "areaM2": 32.2
+        },
+        {
+          "type": "mop",
+          "start": 1800183325.43,
+          "end": 1800185753.973,
+          "areaM2": 20.1
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 57,
+      "batteryUsedPct": 43,
+      "chargeMinutes": 92,
+      "chargeInterrupted": false,
+      "mopWashes": 2,
+      "binEmptyings": 1,
+      "interruptions": 3,
+      "errors": [
+        "wheels_suspended"
+      ],
+      "dryingMinutes": 180,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 1.7,
+        "charging_drying": 128.1,
+        "drying": 88.7,
+        "mop_washing": 12,
+        "bin_emptying": 2.1,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 233
+      }
+    },
+    {
+      "id": "2027-01-17T16:07:51.089Z",
+      "start": 1800202071.089,
+      "runEnd": 1800210434.025,
+      "dockEnd": 1800221821.064,
+      "inProgress": false,
+      "type": "vacuum_then_mop",
+      "map": "Upstairs",
+      "durationMin": 139.4,
+      "robotCleaningTimeMin": 127,
+      "areaM2": 62,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800202071.089,
+          "end": 1800207159.028,
+          "areaM2": 42
+        },
+        {
+          "type": "mop",
+          "start": 1800207159.028,
+          "end": 1800210434.025,
+          "areaM2": 20
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 46,
+      "batteryUsedPct": 54,
+      "chargeMinutes": 105,
+      "chargeInterrupted": false,
+      "mopWashes": 2,
+      "binEmptyings": 3,
+      "interruptions": 0,
+      "errors": [
+        "wheels_suspended"
+      ],
+      "dryingMinutes": 179,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 2.7,
+        "charging_drying": 141.7,
+        "drying": 67.7,
+        "mop_washing": 12.6,
+        "bin_emptying": 4.9,
+        "cleaning": 0,
+        "other": 0.1,
+        "unknown": 0,
+        "total": 230.1
+      }
+    },
+    {
+      "id": "2027-01-19T16:34:23.625Z",
+      "start": 1800376463.625,
+      "runEnd": 1800384721.905,
+      "dockEnd": 1800393436.607,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Downstairs",
+      "durationMin": 137.6,
+      "robotCleaningTimeMin": 119.3,
+      "areaM2": 62.3,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800376463.625,
+          "end": 1800384721.905,
+          "areaM2": 62.3
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 19,
+      "batteryUsedPct": 81,
+      "chargeMinutes": 140,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 1,
+      "interruptions": 2,
+      "errors": [
+        "wheels_suspended"
+      ],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.2,
+        "charging": 86.1,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 3.3,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 90.5
+      }
+    },
+    {
+      "id": "2027-01-21T19:41:20.127Z",
+      "start": 1800560480.127,
+      "runEnd": 1800562857.189,
+      "dockEnd": 1800566305.114,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Upstairs",
+      "durationMin": 39.6,
+      "robotCleaningTimeMin": 38.8,
+      "areaM2": 20.6,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800560480.127,
+          "end": 1800562857.189,
+          "areaM2": 20.6
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 81,
+      "batteryUsedPct": 19,
+      "chargeMinutes": 52,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 0,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.1,
+        "charging": 22.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 23.4
+      }
+    },
+    {
+      "id": "2027-01-23T07:27:18.161Z",
+      "start": 1800689238.161,
+      "runEnd": 1800690714.043,
+      "dockEnd": 1800693136.3,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Upstairs",
+      "durationMin": 24.2,
+      "robotCleaningTimeMin": 23.5,
+      "areaM2": 19.2,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800689264.165,
+          "end": 1800690714.043,
+          "areaM2": 19.2
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 89,
+      "batteryUsedPct": 11,
+      "chargeMinutes": 35,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.1,
+        "charging": 12.8,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 3,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 16.9
+      }
+    },
+    {
+      "id": "2027-01-23T09:13:38.637Z",
+      "start": 1800695618.637,
+      "runEnd": 1800699852.138,
+      "dockEnd": 1800711270.054,
+      "inProgress": false,
+      "type": "vacuum_then_mop",
+      "map": "Upstairs",
+      "durationMin": 70.4,
+      "robotCleaningTimeMin": 63,
+      "areaM2": 37.8,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800695627.457,
+          "end": 1800697195.123,
+          "areaM2": 17.8
+        },
+        {
+          "type": "mop",
+          "start": 1800697195.123,
+          "end": 1800699852.138,
+          "areaM2": 20
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 79,
+      "batteryUsedPct": 21,
+      "chargeMinutes": 61,
+      "chargeInterrupted": false,
+      "mopWashes": 2,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": 180,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 1.5,
+        "charging_drying": 76.3,
+        "drying": 105.8,
+        "mop_washing": 12.9,
+        "bin_emptying": 1.3,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 198.2
+      }
+    },
+    {
+      "id": "2027-01-24T10:25:48.117Z",
+      "start": 1800786348.117,
+      "runEnd": 1800792463.827,
+      "dockEnd": 1800803856.041,
+      "inProgress": false,
+      "type": "vacuum_then_mop",
+      "map": "Downstairs",
+      "durationMin": 101.9,
+      "robotCleaningTimeMin": 94.3,
+      "areaM2": 55,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800786348.117,
+          "end": 1800789895.065,
+          "areaM2": 33
+        },
+        {
+          "type": "mop",
+          "start": 1800789895.065,
+          "end": 1800792463.827,
+          "areaM2": 22
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 56,
+      "batteryUsedPct": 44,
+      "chargeMinutes": 93,
+      "chargeInterrupted": false,
+      "mopWashes": 2,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": 180,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 1.1,
+        "charging_drying": 122,
+        "drying": 78.7,
+        "mop_washing": 12.4,
+        "bin_emptying": 2.4,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 217.1
+      }
+    },
+    {
+      "id": "2027-01-26T18:46:27.078Z",
+      "start": 1800989187.078,
+      "runEnd": 1800993686.089,
+      "dockEnd": 1800998645.832,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Downstairs",
+      "durationMin": 75,
+      "robotCleaningTimeMin": 67.7,
+      "areaM2": 38.8,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1800989187.078,
+          "end": 1800993686.089,
+          "areaM2": 38.8
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 63,
+      "batteryUsedPct": 37,
+      "chargeMinutes": 78,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 2,
+      "interruptions": 1,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.2,
+        "charging": 42.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 3.9,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 47.3
+      }
+    },
+    {
+      "id": "2027-01-28T18:31:40.017Z",
+      "start": 1801161100.017,
+      "runEnd": 1801164333.032,
+      "dockEnd": 1801168328.284,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Upstairs",
+      "durationMin": 53.9,
+      "robotCleaningTimeMin": 53.1,
+      "areaM2": 31.8,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1801161100.017,
+          "end": 1801164333.032,
+          "areaM2": 31.8
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 75,
+      "batteryUsedPct": 25,
+      "chargeMinutes": 62,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.1,
+        "charging": 28.6,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 1.9,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 31.7
+      }
+    },
+    {
+      "id": "2027-01-29T17:24:15.438Z",
+      "start": 1801243455.438,
+      "runEnd": 1801245846.436,
+      "dockEnd": 1801249228.276,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Upstairs",
+      "durationMin": 39.7,
+      "robotCleaningTimeMin": 38.8,
+      "areaM2": 29,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1801243464.277,
+          "end": 1801245846.436,
+          "areaM2": 29
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 82,
+      "batteryUsedPct": 18,
+      "chargeMinutes": 51,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 1,
+      "interruptions": 0,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.2,
+        "charging": 21.6,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 2.4,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 25.2
+      }
+    },
+    {
+      "id": "2027-01-30T06:55:36.200Z",
+      "start": 1801292136.2,
+      "runEnd": 1801300354.912,
+      "dockEnd": 1801306572.028,
+      "inProgress": false,
+      "type": "vacuum",
+      "map": "Downstairs",
+      "durationMin": 137,
+      "robotCleaningTimeMin": 91.7,
+      "areaM2": 58.2,
+      "phases": [
+        {
+          "type": "vacuum",
+          "start": 1801292136.2,
+          "end": 1801300354.912,
+          "areaM2": 58.2
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 48,
+      "batteryUsedPct": 52,
+      "chargeMinutes": 99,
+      "chargeInterrupted": false,
+      "mopWashes": 0,
+      "binEmptyings": 1,
+      "interruptions": 2,
+      "errors": [],
+      "dryingMinutes": null,
+      "energyWh": {
+        "standby": 1.1,
+        "charging": 58.5,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 2.6,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 62.3
+      }
+    },
+    {
+      "id": "2027-01-30T13:19:06.349Z",
+      "start": 1801315146.349,
+      "runEnd": 1801320622.032,
+      "dockEnd": 1801332038.819,
+      "inProgress": false,
+      "type": "mop",
+      "map": "Downstairs",
+      "durationMin": 88.2,
+      "robotCleaningTimeMin": 49.3,
+      "areaM2": 30.2,
+      "phases": [
+        {
+          "type": "mop",
+          "start": 1801315330.809,
+          "end": 1801320622.032,
+          "areaM2": 30.2
+        }
+      ],
+      "batteryStart": 100,
+      "batteryEnd": 85,
+      "batteryUsedPct": 15,
+      "chargeMinutes": 51,
+      "chargeInterrupted": false,
+      "mopWashes": 3,
+      "binEmptyings": 0,
+      "interruptions": 2,
+      "errors": [],
+      "dryingMinutes": 180,
+      "energyWh": {
+        "standby": 0.4,
+        "charging": 1,
+        "charging_drying": 60.4,
+        "drying": 108.4,
+        "mop_washing": 9.3,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0,
+        "total": 179.5
+      }
+    }
+  ],
+  "energyWh": {
+    "standby": 2072.2,
+    "charging": 299.1,
+    "charging_drying": 698.5,
+    "drying": 641.2,
+    "mop_washing": 81.1,
+    "bin_emptying": 30.4,
+    "cleaning": 0,
+    "other": 0.5,
+    "unknown": 0.1,
+    "total": 3823
+  },
+  "counterWh": 3823,
+  "powerIntegralWh": 3828.3,
+  "activityHours": {
+    "standby": 446.19,
+    "charging": 9.47,
+    "charging_drying": 8.34,
+    "drying": 12.51,
+    "mop_washing": 0.9,
+    "bin_emptying": 0.1,
+    "cleaning": 16.68,
+    "other": 2.73,
+    "unknown": 0.02
+  },
+  "standbyW": 4.64,
+  "chargeWhPerPct": 1.21,
+  "chargeMinPerPct": 2.31,
+  "byType": {
+    "vacuum": {
+      "sessions": 8,
+      "cleaningMin": 540.1,
+      "areaM2": 280.5,
+      "energyWh": 315.8,
+      "speedM2PerH": 31.2,
+      "whPerM2": 1.13,
+      "whPerSession": 39.5,
+      "batteryPctPerM2": 0.92
+    },
+    "vacuum_then_mop": {
+      "sessions": 5,
+      "cleaningMin": 565.6,
+      "areaM2": 267.9,
+      "energyWh": 1111.2,
+      "speedM2PerH": 28.4,
+      "whPerM2": 4.15,
+      "whPerSession": 222.2,
+      "batteryPctPerM2": 0.76
+    },
+    "mop": {
+      "sessions": 1,
+      "cleaningMin": 88.2,
+      "areaM2": 30.2,
+      "energyWh": 179.5,
+      "speedM2PerH": 20.5,
+      "whPerM2": 5.94,
+      "whPerSession": 179.5,
+      "batteryPctPerM2": 0.5
+    }
+  },
+  "days": [
+    {
+      "date": "2027-01-10",
+      "start": 1799613615.875,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 83.4,
+      "activityWh": {
+        "standby": 0,
+        "charging": 0,
+        "charging_drying": 48.8,
+        "drying": 34.6,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": null
+    },
+    {
+      "date": "2027-01-11",
+      "start": 1799618400,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 176,
+      "activityWh": {
+        "standby": 103.8,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 72.2,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.62
+    },
+    {
+      "date": "2027-01-12",
+      "start": 1799704800,
+      "sessions": 1,
+      "cleaningMin": 33.1,
+      "areaM2": 20.6,
+      "energyWh": 123.2,
+      "activityWh": {
+        "standby": 105.9,
+        "charging": 17.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0.1,
+        "unknown": 0
+      },
+      "standbyW": 4.66
+    },
+    {
+      "date": "2027-01-13",
+      "start": 1799791200,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 109.9,
+      "activityWh": {
+        "standby": 109.9,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.58
+    },
+    {
+      "date": "2027-01-14",
+      "start": 1799877600,
+      "sessions": 1,
+      "cleaningMin": 126.8,
+      "areaM2": 60.8,
+      "energyWh": 318.2,
+      "activityWh": {
+        "standby": 85.8,
+        "charging": 1.8,
+        "charging_drying": 121.1,
+        "drying": 85.1,
+        "mop_washing": 21.8,
+        "bin_emptying": 2.5,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.56
+    },
+    {
+      "date": "2027-01-15",
+      "start": 1799964000,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 110.7,
+      "activityWh": {
+        "standby": 110.7,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.61
+    },
+    {
+      "date": "2027-01-16",
+      "start": 1800050400,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 110.1,
+      "activityWh": {
+        "standby": 110.1,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.59
+    },
+    {
+      "date": "2027-01-17",
+      "start": 1800136800,
+      "sessions": 2,
+      "cleaningMin": 266.5,
+      "areaM2": 114.3,
+      "energyWh": 523.4,
+      "activityWh": {
+        "standby": 61,
+        "charging": 4.4,
+        "charging_drying": 269.8,
+        "drying": 156.4,
+        "mop_washing": 24.6,
+        "bin_emptying": 7,
+        "cleaning": 0,
+        "other": 0.2,
+        "unknown": 0
+      },
+      "standbyW": 4.56
+    },
+    {
+      "date": "2027-01-18",
+      "start": 1800223200,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 110.9,
+      "activityWh": {
+        "standby": 110.9,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.62
+    },
+    {
+      "date": "2027-01-19",
+      "start": 1800309600,
+      "sessions": 1,
+      "cleaningMin": 137.6,
+      "areaM2": 62.3,
+      "energyWh": 181.2,
+      "activityWh": {
+        "standby": 91.9,
+        "charging": 86.1,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 3.3,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.74
+    },
+    {
+      "date": "2027-01-20",
+      "start": 1800396000,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 111.1,
+      "activityWh": {
+        "standby": 111.1,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.63
+    },
+    {
+      "date": "2027-01-21",
+      "start": 1800482400,
+      "sessions": 1,
+      "cleaningMin": 39.6,
+      "areaM2": 20.6,
+      "energyWh": 127.4,
+      "activityWh": {
+        "standby": 105.1,
+        "charging": 22.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.68
+    },
+    {
+      "date": "2027-01-22",
+      "start": 1800568800,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 110.4,
+      "activityWh": {
+        "standby": 110.4,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.6
+    },
+    {
+      "date": "2027-01-23",
+      "start": 1800655200,
+      "sessions": 2,
+      "cleaningMin": 94.6,
+      "areaM2": 57,
+      "energyWh": 300,
+      "activityWh": {
+        "standby": 86.2,
+        "charging": 14.3,
+        "charging_drying": 76.3,
+        "drying": 105.8,
+        "mop_washing": 12.9,
+        "bin_emptying": 4.3,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0.1
+      },
+      "standbyW": 4.61
+    },
+    {
+      "date": "2027-01-24",
+      "start": 1800741600,
+      "sessions": 1,
+      "cleaningMin": 101.9,
+      "areaM2": 55,
+      "energyWh": 304.1,
+      "activityWh": {
+        "standby": 87.4,
+        "charging": 1.1,
+        "charging_drying": 122,
+        "drying": 78.7,
+        "mop_washing": 12.4,
+        "bin_emptying": 2.4,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.55
+    },
+    {
+      "date": "2027-01-25",
+      "start": 1800828000,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 110.7,
+      "activityWh": {
+        "standby": 110.7,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.61
+    },
+    {
+      "date": "2027-01-26",
+      "start": 1800914400,
+      "sessions": 1,
+      "cleaningMin": 75,
+      "areaM2": 38.8,
+      "energyWh": 147.5,
+      "activityWh": {
+        "standby": 101.4,
+        "charging": 42.2,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 3.9,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.72
+    },
+    {
+      "date": "2027-01-27",
+      "start": 1801000800,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 111.2,
+      "activityWh": {
+        "standby": 111.2,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.63
+    },
+    {
+      "date": "2027-01-28",
+      "start": 1801087200,
+      "sessions": 1,
+      "cleaningMin": 53.9,
+      "areaM2": 31.8,
+      "energyWh": 134.1,
+      "activityWh": {
+        "standby": 103.5,
+        "charging": 28.6,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 1.9,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.69
+    },
+    {
+      "date": "2027-01-29",
+      "start": 1801173600,
+      "sessions": 1,
+      "cleaningMin": 39.7,
+      "areaM2": 29,
+      "energyWh": 130.1,
+      "activityWh": {
+        "standby": 106.1,
+        "charging": 21.6,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 2.4,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.72
+    },
+    {
+      "date": "2027-01-30",
+      "start": 1801260000,
+      "sessions": 2,
+      "cleaningMin": 225.2,
+      "areaM2": 88.4,
+      "energyWh": 314.2,
+      "activityWh": {
+        "standby": 74,
+        "charging": 59.5,
+        "charging_drying": 60.4,
+        "drying": 108.4,
+        "mop_washing": 9.3,
+        "bin_emptying": 2.6,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.79
+    },
+    {
+      "date": "2027-01-31",
+      "start": 1801346400,
+      "sessions": 0,
+      "cleaningMin": 0,
+      "areaM2": 0,
+      "energyWh": 75.1,
+      "activityWh": {
+        "standby": 75.1,
+        "charging": 0,
+        "charging_drying": 0,
+        "drying": 0,
+        "mop_washing": 0,
+        "bin_emptying": 0,
+        "cleaning": 0,
+        "other": 0,
+        "unknown": 0
+      },
+      "standbyW": 4.81
+    }
+  ]
+}

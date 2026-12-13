@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "sensor": {
+      "charge_energy_per_percent": {
+        "default": "mdi:battery-charging-50"
+      },
+      "charge_time_per_percent": {
+        "default": "mdi:battery-clock"
+      },
+      "cleaning_area": {
+        "default": "mdi:texture-box"
+      },
+      "cleaning_time": {
+        "default": "mdi:timer-outline"
+      },
+      "energy": {
+        "default": "mdi:lightning-bolt"
+      },
+      "energy_bin_emptying": {
+        "default": "mdi:delete-empty"
+      },
+      "energy_charging": {
+        "default": "mdi:battery-charging"
+      },
+      "energy_charging_drying": {
+        "default": "mdi:battery-charging-outline"
+      },
+      "energy_drying": {
+        "default": "mdi:fan"
+      },
+      "energy_mop_washing": {
+        "default": "mdi:water-sync"
+      },
+      "energy_standby": {
+        "default": "mdi:power-sleep"
+      },
+      "last_session_area": {
+        "default": "mdi:texture-box"
+      },
+      "last_session_battery_used": {
+        "default": "mdi:battery-minus"
+      },
+      "last_session_duration": {
+        "default": "mdi:timer-outline"
+      },
+      "last_session_end": {
+        "default": "mdi:calendar-clock"
+      },
+      "last_session_energy": {
+        "default": "mdi:lightning-bolt-outline"
+      },
+      "last_session_type": {
+        "default": "mdi:robot-vacuum",
+        "state": {
+          "vacuum": "mdi:robot-vacuum",
+          "mop": "mdi:water-outline",
+          "vacuum_and_mop": "mdi:robot-vacuum-variant",
+          "vacuum_then_mop": "mdi:robot-vacuum-variant",
+          "unknown": "mdi:help-circle-outline"
+        }
+      },
+      "sessions": {
+        "default": "mdi:counter"
+      },
+      "standby_power": {
+        "default": "mdi:power-sleep"
+      }
+    },
+    "button": {
+      "rebuild": {
+        "default": "mdi:database-refresh"
+      }
+    }
+  }
+}

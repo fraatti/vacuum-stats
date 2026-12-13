@@ -1,0 +1,13 @@
+{
+  "domain": "vacuum_stats",
+  "name": "Vacuum Stats",
+  "codeowners": ["@fraatti"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/fraatti/vacuum-stats",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/fraatti/vacuum-stats/issues",
+  "requirements": [],
+  "version": "0.1.0-beta.6"
+}

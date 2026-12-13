@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vacuum Stats",
+        "description": "Choose the robot vacuum. If its dock's outlet is measured (for example with a smart plug), add the energy and power sensors to get electricity per cleaning and per dock activity.",
+        "data": {
+          "vacuum": "Vacuum",
+          "energy_entity": "Energy sensor (kWh)",
+          "power_entity": "Power sensor (W)"
+        },
+        "data_description": {
+          "energy_entity": "Optional. Totals come from this counter.",
+          "power_entity": "Optional. Needed to split energy by activity."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This vacuum is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vacuum Stats settings",
+        "description": "Energy sensors and the entities found on the vacuum. Leave an entity empty to stop using it.",
+        "data": {
+          "energy_entity": "Energy sensor (kWh)",
+          "power_entity": "Power sensor (W)",
+          "status_entity": "Status",
+          "battery_entity": "Battery",
+          "area_entity": "Cleaning area",
+          "cleaning_time_entity": "Cleaning time",
+          "mop_attached_entity": "Mop attached",
+          "cleaning_mode_entity": "Cleaning mode",
+          "drying_entity": "Mop drying time left",
+          "map_entity": "Selected map",
+          "error_entity": "Vacuum error",
+          "timeline_days": "Keep timelines (days)"
+        },
+        "data_description": {
+          "timeline_days": "How many days of power-and-activity timelines the card can show. About 2.5 kB a day."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "sessions": {
+        "name": "Cleanings"
+      },
+      "cleaning_time": {
+        "name": "Cleaning time"
+      },
+      "cleaning_area": {
+        "name": "Cleaned area"
+      },
+      "energy": {
+        "name": "Energy"
+      },
+      "energy_standby": {
+        "name": "Energy standby"
+      },
+      "energy_charging": {
+        "name": "Energy charging"
+      },
+      "energy_charging_drying": {
+        "name": "Energy charging and drying"
+      },
+      "energy_drying": {
+        "name": "Energy mop drying"
+      },
+      "energy_mop_washing": {
+        "name": "Energy mop washing"
+      },
+      "energy_bin_emptying": {
+        "name": "Energy bin emptying"
+      },
+      "standby_power": {
+        "name": "Standby power"
+      },
+      "last_session_end": {
+        "name": "Last cleaning"
+      },
+      "last_session_type": {
+        "name": "Last cleaning type",
+        "state": {
+          "vacuum": "Vacuum",
+          "mop": "Mop",
+          "vacuum_and_mop": "Vacuum and mop",
+          "vacuum_then_mop": "Vacuum, then mop",
+          "unknown": "Cleaning"
+        }
+      },
+      "last_session_duration": {
+        "name": "Last cleaning duration"
+      },
+      "last_session_area": {
+        "name": "Last cleaning area"
+      },
+      "last_session_energy": {
+        "name": "Last cleaning energy"
+      },
+      "last_session_battery_used": {
+        "name": "Last cleaning battery used"
+      },
+      "charge_energy_per_percent": {
+        "name": "Charging energy per battery percent"
+      },
+      "charge_time_per_percent": {
+        "name": "Charging time per battery percent"
+      }
+    },
+    "button": {
+      "rebuild": {
+        "name": "Rebuild statistics"
+      }
+    }
+  }
+}

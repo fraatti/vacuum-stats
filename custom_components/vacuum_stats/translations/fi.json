@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vacuum Stats",
+        "description": "Valitse robotti-imuri. Jos telakan pistorasian kulutus mitataan (esimerkiksi älypistorasialla), lisää energia- ja teho-anturi, niin saat sähkönkulutuksen siivouskerroittain ja telakan toiminnoittain.",
+        "data": {
+          "vacuum": "Imuri",
+          "energy_entity": "Energia-anturi (kWh)",
+          "power_entity": "Teho-anturi (W)"
+        },
+        "data_description": {
+          "energy_entity": "Valinnainen. Kokonaiskulutus otetaan tästä laskurista.",
+          "power_entity": "Valinnainen. Tarvitaan energian jakamiseen toiminnoittain."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Tämä imuri on jo lisätty."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vacuum Stats -asetukset",
+        "description": "Energia-anturit ja imurilta löydetyt entiteetit. Jätä entiteetti tyhjäksi, jos sitä ei haluta käyttää.",
+        "data": {
+          "energy_entity": "Energia-anturi (kWh)",
+          "power_entity": "Teho-anturi (W)",
+          "status_entity": "Tila",
+          "battery_entity": "Akku",
+          "area_entity": "Siivottu ala",
+          "cleaning_time_entity": "Siivousaika",
+          "mop_attached_entity": "Moppi kiinni",
+          "cleaning_mode_entity": "Siivoustila",
+          "drying_entity": "Kuivausaikaa jäljellä",
+          "map_entity": "Valittu kartta",
+          "error_entity": "Imurin virhe",
+          "timeline_days": "Aikajanojen säilytys (päivää)"
+        },
+        "data_description": {
+          "timeline_days": "Kuinka monelta päivältä kortti voi näyttää tehon ja toiminnan aikajanan. Noin 2,5 kt päivää kohden."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "sessions": {
+        "name": "Siivouskerrat"
+      },
+      "cleaning_time": {
+        "name": "Siivousaika"
+      },
+      "cleaning_area": {
+        "name": "Siivottu ala"
+      },
+      "energy": {
+        "name": "Energia"
+      },
+      "energy_standby": {
+        "name": "Energia valmiustila"
+      },
+      "energy_charging": {
+        "name": "Energia lataus"
+      },
+      "energy_charging_drying": {
+        "name": "Energia lataus ja kuivaus"
+      },
+      "energy_drying": {
+        "name": "Energia mopin kuivaus"
+      },
+      "energy_mop_washing": {
+        "name": "Energia mopin pesu"
+      },
+      "energy_bin_emptying": {
+        "name": "Energia roskien tyhjennys"
+      },
+      "standby_power": {
+        "name": "Valmiustilan teho"
+      },
+      "last_session_end": {
+        "name": "Viimeisin siivous"
+      },
+      "last_session_type": {
+        "name": "Viimeisimmän siivouksen tyyppi",
+        "state": {
+          "vacuum": "Imurointi",
+          "mop": "Moppaus",
+          "vacuum_and_mop": "Imurointi ja moppaus",
+          "vacuum_then_mop": "Imurointi, sitten moppaus",
+          "unknown": "Siivous"
+        }
+      },
+      "last_session_duration": {
+        "name": "Viimeisimmän siivouksen kesto"
+      },
+      "last_session_area": {
+        "name": "Viimeisimmän siivouksen ala"
+      },
+      "last_session_energy": {
+        "name": "Viimeisimmän siivouksen energia"
+      },
+      "last_session_battery_used": {
+        "name": "Viimeisimmän siivouksen akunkulutus"
+      },
+      "charge_energy_per_percent": {
+        "name": "Latausenergia akkuprosenttia kohden"
+      },
+      "charge_time_per_percent": {
+        "name": "Latausaika akkuprosenttia kohden"
+      }
+    },
+    "button": {
+      "rebuild": {
+        "name": "Laske tilastot uudelleen"
+      }
+    }
+  }
+}
